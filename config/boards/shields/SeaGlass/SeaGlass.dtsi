@@ -82,6 +82,7 @@
     
     kscan_composite: kscan_composite {
         compatible = "zmk,kscan-composite";
+        wakeup-source;
         rows = <5>;
         columns = <5>;
 
@@ -129,6 +130,7 @@
 
     kscan_matrix: kscan_matrix {
         compatible = "zmk,kscan-gpio-matrix";
+        wakeup-source;
         label = "KSCAN";
         diode-direction = "col2row";
         row-gpios
